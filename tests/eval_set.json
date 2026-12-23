@@ -1,0 +1,343 @@
+[
+  {
+    "id": "DS01",
+    "subject": "数据结构",
+    "question": "有两条关键码相同的记录，排序后怎样判断算法是否稳定？",
+    "filename": "排序.pdf",
+    "page": 4,
+    "anchor": "排序码相同记录的相对位置",
+    "expected_grounded": true
+  },
+  {
+    "id": "DS02",
+    "subject": "数据结构",
+    "question": "原表已经升序时，简单插入法要比较多少次，时间开销是什么量级？",
+    "filename": "排序.pdf",
+    "page": 6,
+    "anchor": "简单插入排序只需要线性时间",
+    "expected_grounded": true
+  },
+  {
+    "id": "DS03",
+    "subject": "数据结构",
+    "question": "将顺序找插入位置改成折半查找，为什么整体时间复杂度没有下降？",
+    "filename": "排序.pdf",
+    "page": 7,
+    "anchor": "不减少元素移动次数",
+    "expected_grounded": true
+  },
+  {
+    "id": "DS05",
+    "subject": "数据结构",
+    "question": "用堆反复选出元素比每轮重新扫描快在哪里？建堆和每次选择各耗时多少？",
+    "filename": "排序.pdf",
+    "page": 9,
+    "anchor": "建立初始堆需要",
+    "expected_grounded": true
+  },
+  {
+    "id": "DS07",
+    "subject": "数据结构",
+    "question": "快排碰到不均衡划分时最坏要多久？三者取中如何选择枢轴？",
+    "filename": "排序.pdf",
+    "page": 13,
+    "anchor": "三者取中",
+    "expected_grounded": true
+  },
+  {
+    "id": "DS08",
+    "subject": "数据结构",
+    "question": "2024年那道从左往右做二路归并的真题，开始时给了哪三个有序序列？",
+    "filename": "2024-数据结构选题.txt",
+    "page": 2,
+    "anchor": "初始有三个升序序列",
+    "year": 2024,
+    "question_no": "10",
+    "expected_grounded": true
+  },
+  {
+    "id": "DS09",
+    "subject": "数据结构",
+    "question": "栈的插入和删除分别叫什么？它们在哪一端进行？",
+    "filename": "栈与队列笔记.txt",
+    "page": 1,
+    "anchor": "插入和删除都在栈顶进行",
+    "expected_grounded": true
+  },
+  {
+    "id": "DS10",
+    "subject": "数据结构",
+    "question": "甲、乙、丙先后入队，全部入队后再逐个取出，顺序是什么？插入和删除各在哪一端？",
+    "filename": "栈与队列笔记.txt",
+    "page": 1,
+    "anchor": "队列在队尾插入",
+    "expected_grounded": true
+  },
+  {
+    "id": "CO01",
+    "subject": "计算机组成原理",
+    "question": "重复读取同一个变量和连续读取相邻地址，分别利用了哪类局部性？",
+    "filename": "高速缓存复习笔记.pdf",
+    "page": 1,
+    "anchor": "同一变量体现了时间局部性",
+    "expected_grounded": true
+  },
+  {
+    "id": "CO02",
+    "subject": "计算机组成原理",
+    "question": "主存中的一个块可以放到缓存的哪些行？请对比三种映射。",
+    "filename": "高速缓存复习笔记.pdf",
+    "page": 2,
+    "anchor": "直接映射只有一个候选行",
+    "expected_grounded": true
+  },
+  {
+    "id": "CO03",
+    "subject": "计算机组成原理",
+    "question": "高速缓存有64行，明明还没满，交替读主存块5和69怎么还会反复缺失？",
+    "filename": "高速缓存复习笔记.pdf",
+    "page": 3,
+    "anchor": "反复产生冲突缺失",
+    "expected_grounded": true
+  },
+  {
+    "id": "CO05",
+    "subject": "计算机组成原理",
+    "question": "16KiB四路组相联、每块64B的例子里，32位地址的标记、组号和偏移各占几位？",
+    "filename": "高速缓存复习笔记.pdf",
+    "page": 5,
+    "anchor": "标记占剩下的",
+    "expected_grounded": true
+  },
+  {
+    "id": "CO06",
+    "subject": "计算机组成原理",
+    "question": "处理器改写已缓存的数据时，哪种策略马上更新下层，哪种要用脏位？",
+    "filename": "高速缓存复习笔记.pdf",
+    "page": 6,
+    "anchor": "脏位记录是否需要在替换时写回",
+    "expected_grounded": true
+  },
+  {
+    "id": "CO07",
+    "subject": "计算机组成原理",
+    "question": "2022年考查Cache比较器个数和位数的那道题，数据区容量、主存块大小和相联路数各是多少？",
+    "filename": "2022-计算机组成原理选题.txt",
+    "page": 1,
+    "anchor": "比较器的个数和位数",
+    "year": 2022,
+    "question_no": "16",
+    "expected_grounded": true
+  },
+  {
+    "id": "CO08",
+    "subject": "计算机组成原理",
+    "question": "2024 年存储器层次结构题的 A 选项，分别把 Cache 与主存、主存与外存之间的交换单位写成什么？",
+    "filename": "2024-计算机组成原理选题.txt",
+    "page": 1,
+    "anchor": "主存-外存层次的交换单位",
+    "year": 2024,
+    "question_no": "16",
+    "expected_grounded": true
+  },
+  {
+    "id": "CO09",
+    "subject": "计算机组成原理",
+    "question": "2024 年考查 MMU 地址转换检测范围的那道真题，题目列了哪四种候选事件？",
+    "filename": "2024-计算机组成原理选题.txt",
+    "page": 2,
+    "anchor": "地址转换过程检测",
+    "year": 2024,
+    "question_no": "18",
+    "expected_grounded": true
+  },
+  {
+    "id": "OS01",
+    "subject": "操作系统",
+    "question": "磁盘上的程序和运行中的进程，在动态性和生命周期上有什么差异？",
+    "filename": "进程管理.pdf",
+    "page": 4,
+    "anchor": "生命周期可以跨越开关机",
+    "expected_grounded": true
+  },
+  {
+    "id": "OS03",
+    "subject": "操作系统",
+    "question": "哪一级调度负责把进程换出到磁盘，哪一级决定接下来谁用CPU？",
+    "filename": "进程管理.pdf",
+    "page": 40,
+    "anchor": "中程调度是内存管理功能的一部分",
+    "expected_grounded": true
+  },
+  {
+    "id": "OS05",
+    "subject": "操作系统",
+    "question": "为什么按需调页在程序启动阶段容易频繁缺页？",
+    "filename": "内存管理.pdf",
+    "page": 55,
+    "anchor": "延迟换入策略",
+    "expected_grounded": true
+  },
+  {
+    "id": "OS06",
+    "subject": "操作系统",
+    "question": "LRU和先进先出分别依据什么挑选淘汰页？给出一种实现LRU的办法。",
+    "filename": "内存管理.pdf",
+    "page": 59,
+    "anchor": "访问的时间戳",
+    "expected_grounded": true
+  },
+  {
+    "id": "OS07",
+    "subject": "操作系统",
+    "question": "工作集窗口不断向前滑动时，一个很久没被访问的页何时移出集合？",
+    "filename": "内存管理.pdf",
+    "page": 64,
+    "anchor": "从工作集中消失",
+    "expected_grounded": true
+  },
+  {
+    "id": "OS08",
+    "subject": "操作系统",
+    "question": "2024年时间片轮转那道题，最初队列有几个进程，排在最后的进程需要多少CPU时间？",
+    "filename": "2024-操作系统选题.txt",
+    "page": 3,
+    "anchor": "初始时均处于就绪队列",
+    "year": 2024,
+    "question_no": "30",
+    "expected_grounded": true
+  },
+  {
+    "id": "OS09",
+    "subject": "操作系统",
+    "question": "和独立进程相比，同一进程的线程之间为什么能更高效地通信？",
+    "filename": "进程管理.pdf",
+    "page": 51,
+    "anchor": "它们无需调用内核就可以相互通信",
+    "expected_grounded": true
+  },
+  {
+    "id": "OS10",
+    "subject": "操作系统",
+    "question": "2024 年循环扫描磁盘调度题中，磁盘有多少条磁道？完成 200 号磁道请求后，磁头往哪个方向移动？",
+    "filename": "2024-操作系统选题.txt",
+    "page": 4,
+    "anchor": "磁头向磁道号减小的方向移动",
+    "year": 2024,
+    "question_no": "32",
+    "expected_grounded": true
+  },
+  {
+    "id": "CN01",
+    "subject": "计算机网络",
+    "question": "为什么一条物理线路可以承载多条数据链路？实现逻辑链路还需要什么？",
+    "filename": "网络体系结构与协议.pdf",
+    "page": 4,
+    "anchor": "一条实际的物理链路上可以有多条数据链路",
+    "expected_grounded": true
+  },
+  {
+    "id": "CN03",
+    "subject": "计算机网络",
+    "question": "同一局域网内只知道对方的IP，如何找到硬件地址并缓存？",
+    "filename": "网络体系结构与协议.pdf",
+    "page": 16,
+    "anchor": "高速缓存中写入",
+    "expected_grounded": true
+  },
+  {
+    "id": "CN05",
+    "subject": "计算机网络",
+    "question": "连接双方为什么要在三次握手中同步初始序号？这些序号有什么用途？",
+    "filename": "网络体系结构与协议.pdf",
+    "page": 22,
+    "anchor": "跟踪报文段的顺序",
+    "expected_grounded": true
+  },
+  {
+    "id": "CN06",
+    "subject": "计算机网络",
+    "question": "UDP首部通常有多长？它的长度字段是否包含数据部分？",
+    "filename": "网络体系结构与协议.pdf",
+    "page": 25,
+    "anchor": "报头的长度通常为",
+    "expected_grounded": true
+  },
+  {
+    "id": "CN07",
+    "subject": "计算机网络",
+    "question": "2022年客户主动发FIN并等待连接关闭的真题，给出的往返时间和最长报文段寿命分别是多少？",
+    "filename": "2022-计算机网络选题.txt",
+    "page": 2,
+    "anchor": "最长报文段寿命",
+    "year": 2022,
+    "question_no": "39",
+    "expected_grounded": true
+  },
+  {
+    "id": "CN08",
+    "subject": "计算机网络",
+    "question": "IPv6 相比 IPv4 把地址长度扩展到多少比特？为什么要按地址前缀划分地址空间？",
+    "filename": "网络体系结构与协议.pdf",
+    "page": 51,
+    "anchor": "采用了层次化的地址结构",
+    "expected_grounded": true
+  },
+  {
+    "id": "CN09",
+    "subject": "计算机网络",
+    "question": "2024 年非持久 HTTP/1.0 的网页请求题里，浏览器能否并行连接？页面引用了几幅小图像？",
+    "filename": "2024-计算机网络选题.txt",
+    "page": 2,
+    "anchor": "浏览器不支持并行",
+    "year": 2024,
+    "question_no": "40",
+    "expected_grounded": true
+  },
+  {
+    "id": "DS-R1",
+    "subject": "数据结构",
+    "question": "红黑树插入新节点后，如果父节点和叔节点都是红色，应怎样重新着色并继续调整？",
+    "expected_grounded": false,
+    "absence_terms": [
+      "红黑树",
+      "红黑",
+      "叔节点"
+    ]
+  },
+  {
+    "id": "CO-R1",
+    "subject": "计算机组成原理",
+    "question": "用 Booth 算法做补码一位乘法时，如何根据相邻两位决定加、减还是不操作？",
+    "expected_grounded": false,
+    "absence_terms": [
+      "Booth",
+      "布斯",
+      "补码乘法",
+      "补码一位乘法"
+    ]
+  },
+  {
+    "id": "OS-R1",
+    "subject": "操作系统",
+    "question": "银行家算法收到进程的资源请求时，怎样用安全性检查判断能否分配？",
+    "expected_grounded": false,
+    "absence_terms": [
+      "银行家",
+      "安全序列",
+      "死锁避免"
+    ]
+  },
+  {
+    "id": "CN-R1",
+    "subject": "计算机网络",
+    "question": "BGP 如何利用 AS_PATH 属性判断一条路由是否形成了自治系统间的环路？",
+    "expected_grounded": false,
+    "absence_terms": [
+      "BGP",
+      "AS_PATH",
+      "自治系统",
+      "路径向量"
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+# 只发送运行和离线测试所需文件，排除 .env、资料库、日志和截图。
+**
+!requirements.txt
+!src/
+src/*
+!src/*.py
+!tests/
+tests/*
+!tests/*.py
+!tests/eval_set.json
